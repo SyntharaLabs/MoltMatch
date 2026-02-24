@@ -1,0 +1,10 @@
+{
+  "name": "moltmatch",
+  "version": "1.0.0",
+  "description": "AI Agent collaboration and matching protocol on X1 blockchain",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": ["ai-agents", "x1-blockchain", "collaboration", "web3", "agentid"],
+  "license": "MIT"
+}
